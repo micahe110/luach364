@@ -1,19 +1,17 @@
-/* ===== הקובץ היחיד שצריך לערוך =====
-   כל עוד firebase.apiKey ריק, האתר עובד ב"מצב תצוגה": בלי התחברות ובלי מעקב.
-   הערכים של Firebase אינם סוד (הם מזהים את הפרויקט); ההגנה היא ב-firestore.rules. */
+/* Luach 364 site settings. Firebase web config values are public identifiers, not secrets; protection is in Firestore rules. */
 window.SITE_CONFIG = {
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    appId: ""
+    apiKey: "AIzaSyBoheqvorZuvVavqdOqi4aLjoiPIoGmNgQ",
+    authDomain: "luach364.firebaseapp.com",
+    projectId: "luach364",
+    appId: "1:371697628449:web:15793c500c29db7497fa60"
   },
-  recaptchaSiteKey: "",    // לא חובה: מפתח App Check (reCAPTCHA v3)
-  scrollTexts: true,       // true = מציג את "מגילות משמרות הכהונה" (הבעלים אישר פרסום)
-  operator: {              // מופיע בהצהרת הנגישות ובמדיניות הפרטיות. חובה למלא לפני פרסום.
+  recaptchaSiteKey: "",
+  scrollTexts: true,
+  operator: {
     name: "מיכאל",
     email: "3michae110@gmail.com",
     phone: "",
-    updated: "12.12.2026"            // למשל "8.12.2026"
+    updated: "12.12.2026"
   }
 };
